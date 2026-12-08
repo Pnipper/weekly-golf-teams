@@ -28,9 +28,8 @@ is a file on your computer.
 
 GETTING STARTED (ONE TIME ONLY)
 -------------------------------
-1. In the email, point at the attachment "Weekly Golf Teams.html" and
-   click the download arrow. Then open your "Downloads" folder and
-   drag "Weekly Golf Teams" onto your Desktop.
+1. Save the program file ("Weekly Golf Teams.html") to your Desktop.
+   If it landed in your Downloads folder, drag it onto your Desktop.
 2. Double-click "Weekly Golf Teams" on your Desktop. It opens in your
    web browser. You do not need the internet for it to work.
 
