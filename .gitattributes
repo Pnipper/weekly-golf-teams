@@ -1,0 +1,4 @@
+*.bat text eol=crlf
+READ\ ME\ -\ Weekly\ Golf\ Teams.txt text eol=crlf
+*.ico binary
+*.png binary

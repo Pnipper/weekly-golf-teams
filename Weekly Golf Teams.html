@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly Golf Teams</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="claude:search" content="A team maker and player book for a weekly golf group. Keep each player's handicap, phone, email and notes in a dropdown, check off who is playing, and it draws fair teams that rotate partners, with optional balancing by handicap and contact details on every team card. Looks like a clubhouse starter's board in fairway green with a pin-flag yellow accent. Also called a golf pairings generator, league roster or foursome scheduler.">
+<style>
+/* VOICE: friendly, plain, big and clear for a dad who "gets by" with computers.
+   IDEA: the clubhouse starter's board, with the pro shop's player book beside it.
+   PICTURE: the team cards themselves, large, on a fairway-green board.
+   COLOUR and TYPE: fairway green, white cards, pin-flag yellow accent; Barlow Condensed + Source Sans 3.
+   LAYOUT: board first, then player book + who's playing, then past weeks. */
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f2,#0f1a13);--ink:light-dark(#152319,#e8efe9);--mute:light-dark(#566457,#9fb1a3);--card:light-dark(#fff,#18261c);--line:light-dark(#d6ded5,#2b3d30);--field:light-dark(#fff,#0f1a13);--green:#1e5b34;--green2:#174a2a;--link:light-dark(#1e5b34,#8fd3a5);--flag:#f5c518;--warn:light-dark(#a3470d,#f0a46b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Arial,Helvetica,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+button,input,select,textarea{font:inherit;font-size:16px}
+.btn{min-height:46px;padding:0 18px;border-radius:10px;border:2px solid transparent;font-weight:700;cursor:pointer;background:var(--flag);color:#1b1a10}
+.btn.ghost{background:transparent;border-color:currentColor;color:inherit}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.seg label:focus-within,.lnk:focus-visible{outline:3px solid var(--flag);outline-offset:2px}
+.small{font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.board{background:var(--green);color:#fff;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 60px,transparent 60px 120px)}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:22px}
+.top h1{font-size:clamp(36px,6vw,52px)}
+.top p{margin:4px 0 0;color:#cfe3d4}
+.datebox{display:flex;flex-direction:column;gap:4px;font-size:14px;color:#cfe3d4}
+.datebox input{min-height:46px;border-radius:10px;border:0;padding:0 12px;background:#fff;color:#152319}
+.teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:16px}
+.team{background:#fff;color:#152319;border-radius:14px;padding:16px 18px 14px;box-shadow:0 6px 0 var(--green2),0 10px 24px rgba(0,0,0,.25);animation:pop .35s ease-out both}
+@keyframes pop{from{transform:translateY(8px);opacity:0}}
+.team h3{font-size:26px;display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.team h3 svg{flex:none}
+.team ul{list-style:none;margin:0;padding:0}
+.team li{padding:8px 0;border-bottom:1px dashed #cfd8ce}
+.team .nm{display:flex;justify-content:space-between;gap:8px;font-size:19px;font-weight:700}
+.team .nm span{font-weight:400;color:#5b6a5d;white-space:nowrap;font-size:15px}
+.team .ct{font-size:15px;color:#3d4b3f;overflow-wrap:anywhere}
+.team .ct a{color:#1e5b34;white-space:nowrap}
+.team .nt{font-size:14px;color:#6b5a2a;font-style:italic}
+.team .meta{margin-top:8px;font-size:14px;color:#5b6a5d}
+.team .meta b{color:#a3470d}
+.empty{border:2px dashed rgba(255,255,255,.45);border-radius:14px;padding:32px;text-align:center;color:#dfeee3}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.board .btn.ghost{color:#fff}
+#note{margin:14px 0 0;color:#fbe7a0;min-height:1.5em}
+#sync{font-size:13px;color:#cfe3d4;margin:6px 0 0}
+</style>
+<section class="band board">
+ <div class="wrap">
+  <div class="top">
+   <div><h1>This week's teams</h1><p>Check off who's playing below, then tap <b>Make teams</b>.</p></div>
+   <label class="datebox">Match date<input type="date" id="date"></label>
+  </div>
+  <div class="teams" id="teams"></div>
+  <div class="actions">
+   <button class="btn" id="make">Make teams</button>
+   <button class="btn ghost" id="copy">Copy teams for a text</button>
+   <button class="btn ghost" id="copyem">Copy everyone's emails</button>
+   <button class="btn ghost" id="save">Save this week</button>
+   <button class="btn ghost" id="savefile">Save week to a file</button>
+  </div>
+  <p id="note" role="status"></p>
+  <p id="sync"></p>
+ </div>
+</section>
+
+<style>
+.cols{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}}
+h2{font-size:32px;margin-bottom:6px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.5vw,24px)}
+.fld{display:flex;flex-direction:column;gap:4px;margin-top:12px;font-weight:600;font-size:15px}
+.fld input,.fld select,.fld textarea{min-height:46px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:var(--field);color:var(--ink);width:100%;font-weight:400}
+.fld select{font-weight:700;border:2px solid var(--green)}
+.fld textarea{min-height:84px;resize:vertical}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px}
+@media(max-width:420px){.two{grid-template-columns:minmax(0,1fr)}}
+.req{color:var(--warn)}
+.fbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.fbtns .btn.pri{background:var(--green);color:#fff}
+.fbtns .btn.del{background:transparent;border-color:var(--warn);color:var(--warn)}
+#fmsg{min-height:1.5em;margin:10px 0 0;font-size:15px;color:var(--link);font-weight:600}
+.play{list-style:none;margin:12px 0 0;padding:0}
+.play li{display:flex;align-items:center;gap:10px;padding:4px 0;border-bottom:1px solid var(--line)}
+.play label{flex:1;display:flex;align-items:center;gap:12px;min-height:44px;cursor:pointer;font-weight:600}
+.play label span{font-weight:400;color:var(--mute);font-size:15px;white-space:nowrap}
+.play input{width:26px;height:26px;accent-color:var(--green);flex:none}
+.play li.out label{color:var(--mute);text-decoration:line-through}
+.lnk{background:none;border:0;color:var(--link);font-weight:600;text-decoration:underline;cursor:pointer;min-height:44px;padding:0 4px}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:6px}
+.seg{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 18px}
+.seg label{flex:1;min-width:70px;text-align:center;border:2px solid var(--line);border-radius:10px;padding:10px 6px;cursor:pointer;font-weight:700}
+.seg input{position:absolute;opacity:0}
+.seg label:has(input:checked){border-color:var(--green);background:var(--green);color:#fff}
+.tog{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
+.tog input{width:24px;height:24px;margin-top:2px;accent-color:var(--green);flex:none}
+</style>
+<section class="band">
+ <div class="wrap cols">
+  <div class="panel" id="book">
+   <h2>Player book</h2>
+   <p class="small" style="margin:0">Pick a name to see or change their info. Choose "Add a new player" for someone new.</p>
+   <form id="pf" autocomplete="off">
+    <label class="fld">Player<select id="pick"></select></label>
+    <label class="fld">Name <span class="req" aria-hidden="true">(required)</span><input id="f_name" required></label>
+    <div class="two">
+     <label class="fld">Handicap<input id="f_hcp" type="number" inputmode="decimal" step="0.1"></label>
+     <label class="fld">Phone<input id="f_phone" type="tel" inputmode="tel"></label>
+    </div>
+    <label class="fld">Email<input id="f_email" type="email" inputmode="email"></label>
+    <label class="fld">Notes<textarea id="f_notes" placeholder="Cart or walking, tee time preferences, anything else"></textarea></label>
+    <div class="fbtns">
+     <button class="btn pri" id="fsave" type="submit">Save player</button>
+     <button class="btn ghost" id="fnew" type="button">Add a new player</button>
+     <button class="btn del" id="fdel" type="button" hidden>Delete player</button>
+    </div>
+    <p id="fmsg" role="status"></p>
+   </form>
+  </div>
+  <div>
+   <h2>Who's playing</h2>
+   <p class="small" style="margin:0">Uncheck anyone who's out this week. Tap "Edit" to change someone's info.</p>
+   <ul class="play" id="play"></ul>
+   <div class="links"><button class="lnk" id="allin">Everyone's in</button><button class="lnk" id="allout">Nobody's in</button></div>
+   <button class="btn" id="make2" style="width:100%;margin-top:10px">Make teams with <span id="cnt">0</span> checked players</button>
+   <div class="panel" style="margin-top:20px">
+    <h2 style="font-size:26px">Team settings</h2>
+    <div class="small">Players per team</div>
+    <div class="seg" id="sizes">
+     <label><input type="radio" name="sz" value="2">2</label>
+     <label><input type="radio" name="sz" value="3">3</label>
+     <label><input type="radio" name="sz" value="4">4</label>
+    </div>
+    <label class="tog"><input type="checkbox" id="bal"><span><b>Even out the teams by handicap</b><br><span class="small">Keeps one team from getting all the low handicaps.</span></span></label>
+    <p class="small" style="margin-bottom:0">Teams always mix it up: saved weeks are used to avoid putting the same people together again.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.hist{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+.hist li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 6px 12px 16px;display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.hist b{font-family:Arial,Helvetica,sans-serif;font-size:21px}
+.hist div div{color:var(--mute);font-size:15px}
+.x{width:44px;height:44px;border:0;background:none;color:var(--mute);font-size:24px;cursor:pointer;border-radius:8px;flex:none}
+.x:hover{color:var(--warn);background:var(--bg)}
+</style>
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Past weeks</h2>
+  <p class="small" style="margin:0">Saved weeks are how the tool rotates partners. Names here update when you edit a player.</p>
+  <ul class="hist" id="hist"></ul>
+  <div class="panel" style="margin-top:28px">
+   <h2 style="font-size:26px">Back up and restore</h2>
+   <p class="small" style="margin:4px 0 0">A backup file holds every player and every saved week. Make one now and then and keep it somewhere safe, like a USB stick or a Documents folder. If anything ever gets lost, restore from it.</p>
+   <div class="fbtns">
+    <button class="btn" id="backup" style="background:var(--green);color:#fff">Back up everything to a file</button>
+    <label class="btn ghost" style="display:inline-flex;align-items:center;cursor:pointer">Restore from a backup file<input type="file" id="restore" accept=".json,application/json" hidden></label>
+   </div>
+   <p id="bmsg" role="status" style="min-height:1.5em;margin:10px 0 0;font-weight:600;color:var(--link)"></p>
+  </div>
+ </div>
+</section>
+
+<footer class="band" style="background:var(--green);color:#dfeee3;padding-block:24px;font-size:15px">
+ <div class="wrap">
+  <p style="margin:0 0 6px"><b style="color:#fff">Private and offline.</b> This program opens in your web browser, but it runs on this computer and never uses the internet. Your players' names, phone numbers and emails stay here, unless you copy them into an email yourself.</p>
+  <p style="margin:0">Weekly Golf Teams · Developed by Paul Nipper</p>
+ </div>
+</footer>
+
+<script>
+{
+const LKEY='golfTeams.v2';
+const $=id=>document.getElementById(id);
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtDate=s=>{if(!s||!/^\d{4}-\d\d-\d\d$/.test(s))return String(s||'');const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric',year:'numeric'})};
+const pk=(a,b)=>a<b?a+'|'+b:b+'|'+a;
+const hasH=v=>v!==''&&v!=null&&!isNaN(v);
+const note=t=>{$('note').textContent=t};
+const fmsg=t=>{$('fmsg').textContent=t};
+
+// ---------- state + storage (shared database when available, this browser otherwise) ----------
+let P={},W={},CFG={size:2,balance:false,current:null};
+let db=null,readOnly=false;
+try{const L=JSON.parse(localStorage.getItem(LKEY));if(L){P=L.P||{};W=L.W||{};CFG={...CFG,...(L.CFG||{})}}}catch(e){}
+const saveLocal=()=>{try{localStorage.setItem(LKEY,JSON.stringify({P,W,CFG}))}catch(e){}};
+const queues={};
+function write(path,body){ // one write at a time per document
+ saveLocal();
+ if(!db||readOnly)return;
+ queues[path]=(queues[path]||Promise.resolve()).then(()=>body===null?db.doc(path).delete():db.doc(path).set(body)).catch(e=>{
+  if(e&&e.code==='invalid_argument'){readOnly=true;$('sync').textContent='You can look but not change things here. Ask the person who shared this page to give you edit access.'}
+  else if(e&&e.code==='quota_exceeded'){$('sync').textContent='The saved data is full. Delete some old weeks to make room.'}
+  else $('sync').textContent='Couldn\'t save that change just now. Check the internet connection and try again.';
+ });
+}
+const putPlayer=p=>{P[p.id]=p;write('players/'+p.id,{name:p.name,hcp:p.hcp,phone:p.phone,email:p.email,notes:p.notes,in:!!p.in})};
+const delPlayer=id=>{delete P[id];write('players/'+id,null)};
+const putWeek=w=>{W[w.id]=w;write('weeks/'+w.id,{date:w.date,teams:w.teams.map(t=>({ids:t}))})};
+const delWeek=id=>{delete W[id];write('weeks/'+id,null)};
+const putCfg=()=>write('settings/main',{size:CFG.size,balance:CFG.balance,current:CFG.current?{date:CFG.current.date,teams:CFG.current.teams.map(t=>({ids:t}))}:null});
+const unTeams=a=>Array.isArray(a)?a.map(t=>Array.isArray(t?.ids)?t.ids.map(String):[]):[];
+
+// ---------- helpers ----------
+const players=()=>Object.values(P).sort((a,b)=>String(a.name).localeCompare(String(b.name)));
+const nameOf=id=>P[id]?.name||'(removed player)';
+const weeks=()=>Object.values(W).sort((a,b)=>a.date<b.date?-1:1);
+function pairCounts(){const c={};for(const w of weeks())for(const t of w.teams)for(let i=0;i<t.length;i++)for(let j=i+1;j<t.length;j++){const k=pk(t[i],t[j]);c[k]=(c[k]||0)+1}return c}
+function sizesFor(n,s){if(n<=s)return[n];const k=n%s===0?n/s:(s===2?Math.floor(n/s):Math.ceil(n/s));const out=Array(k).fill(Math.floor(n/k));for(let i=0;i<n%k;i++)out[i]++;return out}
+
+// ---------- make teams ----------
+function makeTeams(){
+ const ids=players().filter(p=>p.in).map(p=>p.id);
+ if(ids.length<2){note('Check off at least 2 players first.');return}
+ const sizes=sizesFor(ids.length,CFG.size),pc=pairCounts();
+ const hc=ids.map(id=>P[id].hcp).filter(hasH).map(Number);
+ const useBal=CFG.balance&&hc.length>=2,avgH=hc.length?hc.reduce((a,b)=>a+b,0)/hc.length:0;
+ const h=id=>hasH(P[id].hcp)?+P[id].hcp:avgH;
+ let best=null,bestCost=Infinity;
+ for(let it=0;it<4000;it++){
+  const a=ids.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}
+  const teams=[];let o=0;for(const z of sizes){teams.push(a.slice(o,o+z));o+=z}
+  let cost=0;
+  for(const t of teams)for(let i=0;i<t.length;i++)for(let j=i+1;j<t.length;j++){const c=pc[pk(t[i],t[j])]||0;cost+=c*c*10}
+  if(useBal){const av=teams.map(t=>t.reduce((s,id)=>s+h(id),0)/t.length);cost+=(Math.max(...av)-Math.min(...av))*3}
+  if(cost<bestCost){bestCost=cost;best=teams}
+ }
+ CFG.current={date:$('date').value||today(),teams:best};putCfg();renderTeams();
+ note(sizes.some(z=>z!==CFG.size)?'Numbers didn\'t divide evenly, so team sizes vary by one. Tap Make teams again for a different mix.':'Not happy with it? Tap Make teams again for a different mix.');
+}
+
+// ---------- render ----------
+const flag='<svg width="22" height="28" viewBox="0 0 22 28" aria-hidden="true"><rect x="2" y="2" width="2.5" height="24" rx="1" fill="#4a5a4c"/><path d="M4.5 3 L20 8 L4.5 13 Z" fill="#f5c518" stroke="#c99b00" stroke-width="1"/><ellipse cx="3.2" cy="26" rx="3" ry="1.2" fill="#1e5b34" opacity=".4"/></svg>';
+function renderTeams(){
+ const el=$('teams');
+ if(!CFG.current){el.innerHTML=`<div class="empty">${Object.keys(P).length?'No teams yet. Tap <b>Make teams</b> to draw this week\'s teams.':'Start by adding your players in the <b>Player book</b> below.'}</div>`;return}
+ const pc=pairCounts(),hw=weeks().length;
+ el.innerHTML=CFG.current.teams.map((t,i)=>{
+  let rep=0;for(let a=0;a<t.length;a++)for(let b=a+1;b<t.length;b++)rep+=pc[pk(t[a],t[b])]?1:0;
+  const hv=t.map(id=>P[id]?.hcp).filter(hasH).map(Number);
+  const avg=hv.length?(hv.reduce((s,v)=>s+v,0)/hv.length).toFixed(1):null;
+  return `<div class="team" style="animation-delay:${i*60}ms"><h3>${flag}Team ${i+1}</h3><ul>${t.map(id=>{const p=P[id]||{};
+   const ph=p.phone?`<a href="tel:${esc(String(p.phone).replace(/[^\d+]/g,''))}">${esc(p.phone)}</a>`:'';
+   const ct=[ph,p.email?esc(p.email):''].filter(Boolean).join(' · ');
+   return `<li><div class="nm">${esc(nameOf(id))}${hasH(p.hcp)?`<span>hcp ${esc(p.hcp)}</span>`:''}</div>${ct?`<div class="ct">${ct}</div>`:''}${p.notes?`<div class="nt">${esc(p.notes)}</div>`:''}</li>`}).join('')}</ul>
+   <div class="meta">${hw?(rep?`<b>${rep} repeat pairing${rep>1?'s':''}</b> from past weeks`:'All new partners'):'No saved weeks yet'}${avg?` · avg hcp ${avg}`:''}</div></div>`}).join('');
+}
+function renderPick(sel){
+ const ps=players();
+ $('pick').innerHTML=`<option value="">➕ Add a new player</option>`+ps.map(p=>`<option value="${esc(p.id)}">${esc(p.name)}${hasH(p.hcp)?' ('+esc(p.hcp)+')':''}</option>`).join('');
+ $('pick').value=sel&&P[sel]?sel:'';
+}
+function fillForm(id){
+ const p=P[id]||{};
+ $('f_name').value=p.name||'';$('f_hcp').value=hasH(p.hcp)?p.hcp:'';$('f_phone').value=p.phone||'';$('f_email').value=p.email||'';$('f_notes').value=p.notes||'';
+ $('fdel').hidden=!P[id];$('fsave').textContent=P[id]?'Save changes':'Save player';resetDel();
+}
+function renderPlay(){
+ const ps=players();
+ $('play').innerHTML=ps.length?ps.map(p=>`<li class="${p.in?'':'out'}"><label><input type="checkbox" data-id="${esc(p.id)}" ${p.in?'checked':''}>${esc(p.name)}${hasH(p.hcp)?`<span>hcp ${esc(p.hcp)}</span>`:''}</label><button class="lnk" data-edit="${esc(p.id)}">Edit</button></li>`).join(''):'<li class="small" style="display:block;padding:10px 0">No players yet. Add them in the Player book.</li>';
+ const n=ps.filter(p=>p.in).length;
+ $('cnt').textContent=n;$('play').setAttribute('aria-label',`${n} playing`);
+}
+function renderHist(){
+ const ws=weeks().reverse();
+ $('hist').innerHTML=ws.length?ws.map(w=>`<li><div><b>${esc(fmtDate(w.date))}</b>${w.teams.map((t,i)=>`<div>Team ${i+1}: ${t.map(id=>esc(nameOf(id))).join(', ')}</div>`).join('')}<button class="lnk" data-f="${esc(w.id)}">Save to a file</button></div><button class="x" data-w="${esc(w.id)}" aria-label="Delete this week">×</button></li>`).join(''):'<li class="small">Nothing saved yet. After you make teams, tap "Save this week".</li>';
+}
+function renderAll(){const cur=$('pick').value;renderPick(cur);renderPlay();renderTeams();renderHist();
+ for(const r of document.querySelectorAll('[name=sz]'))r.checked=+r.value===CFG.size;$('bal').checked=!!CFG.balance}
+
+// ---------- events ----------
+$('date').value=CFG.current?.date||today();
+$('make').onclick=makeTeams;
+$('date').onchange=()=>{if(CFG.current){CFG.current.date=$('date').value;putCfg()}};
+$('pick').onchange=()=>{fillForm($('pick').value);fmsg('')};
+$('fnew').onclick=()=>{$('pick').value='';fillForm('');fmsg('');$('f_name').focus()};
+$('pf').onsubmit=e=>{e.preventDefault();
+ const name=$('f_name').value.trim();if(!name){fmsg('Please type a name.');return}
+ const id=$('pick').value||uid(),old=P[id];
+ const dupe=!old&&players().find(p=>p.name.toLowerCase()===name.toLowerCase());
+ if(dupe){$('pick').value=dupe.id;fillForm(dupe.id);fmsg(`${dupe.name} is already in the book. Their info is shown above.`);return}
+ const hv=$('f_hcp').value;
+ putPlayer({id,name,hcp:hv===''?'':+hv,phone:$('f_phone').value.trim(),email:$('f_email').value.trim(),notes:$('f_notes').value.trim(),in:old?old.in:true});
+ renderPick(id);fillForm(id);renderPlay();renderTeams();renderHist();
+ fmsg(old?`Saved changes for ${name}.`:`Added ${name}. They're checked in for this week.`);
+};
+let delArmed=false,delT;
+function resetDel(){delArmed=false;clearTimeout(delT);$('fdel').textContent='Delete player'}
+$('fdel').onclick=()=>{const id=$('pick').value;if(!P[id])return;
+ if(!delArmed){delArmed=true;$('fdel').textContent='Tap again to delete';delT=setTimeout(resetDel,4000);return}
+ const n=P[id].name;delPlayer(id);
+ if(CFG.current){CFG.current.teams=CFG.current.teams.map(t=>t.filter(x=>x!==id)).filter(t=>t.length);putCfg()}
+ renderPick('');fillForm('');renderPlay();renderTeams();renderHist();fmsg(`Deleted ${n}.`)};
+$('play').addEventListener('change',e=>{const id=e.target.dataset.id;if(!P[id])return;P[id].in=e.target.checked;putPlayer(P[id]);e.target.closest('li').className=P[id].in?'':'out';$('cnt').textContent=players().filter(p=>p.in).length});
+$('make2').onclick=()=>{makeTeams();document.querySelector('.board').scrollIntoView({behavior:'smooth',block:'start'})};
+$('play').addEventListener('click',e=>{const id=e.target.dataset?.edit;if(!id)return;$('pick').value=id;fillForm(id);fmsg('');$('book').scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>$('f_name').focus({preventScroll:true}),400)});
+$('allin').onclick=()=>{for(const p of players())if(!p.in){p.in=true;putPlayer(p)}renderPlay()};
+$('allout').onclick=()=>{for(const p of players())if(p.in){p.in=false;putPlayer(p)}renderPlay()};
+$('sizes').onchange=e=>{CFG.size=+e.target.value;putCfg()};
+$('bal').onchange=e=>{CFG.balance=e.target.checked;putCfg();renderTeams()};
+$('save').onclick=()=>{if(!CFG.current){note('Make teams first, then save them.');return}
+ const d=$('date').value||today();const ex=weeks().find(w=>w.date===d);
+ putWeek({id:ex?ex.id:d,date:d,teams:CFG.current.teams});renderHist();renderTeams();
+ note(ex?`Updated the teams saved for ${fmtDate(d)}.`:`Saved for ${fmtDate(d)}. Next time, partners will be mixed up around these.`)};
+// ---------- files on his computer ----------
+function weekText(date,teams){
+ const L=[`GOLF TEAMS - ${fmtDate(date)}`,'='.repeat(40),''];
+ teams.forEach((t,i)=>{L.push(`TEAM ${i+1}`);for(const id of t){const p=P[id]||{name:nameOf(id)};
+  L.push(`  ${p.name}${hasH(p.hcp)?'   (handicap '+p.hcp+')':''}`);
+  if(p.phone)L.push(`     Phone: ${p.phone}`);if(p.email)L.push(`     Email: ${p.email}`);if(p.notes)L.push(`     Notes: ${p.notes}`)}
+  L.push('')});
+ return L.join('\r\n');
+}
+async function saveToFile(name,text,type,ext,desc,msgEl){
+ const say=t=>{(msgEl||$('note')).textContent=t};
+ if(window.showSaveFilePicker){
+  try{const h=await window.showSaveFilePicker({suggestedName:name,types:[{description:desc,accept:{[type]:[ext]}}]});
+   const w=await h.createWritable();await w.write(text);await w.close();say(`Saved "${h.name}" to your computer.`);return}
+  catch(e){if(e&&e.name==='AbortError'){say('Save cancelled.');return}}
+ }
+ try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;document.body.appendChild(a);a.click();a.remove();
+  say(`Saved "${name}". Look in your Downloads folder (your browser may have asked where to put it).`)}
+ catch(e){say('This browser blocked saving a file. Try opening the program in Chrome or Edge.')}
+}
+const fileDate=d=>(d||today());
+$('savefile').onclick=()=>{if(!CFG.current){note('Make teams first, then save them to a file.');return}
+ const d=$('date').value||CFG.current.date;saveToFile(`Golf Teams ${fileDate(d)}.txt`,weekText(d,CFG.current.teams),'text/plain','.txt','Text file')};
+$('backup').onclick=()=>{saveToFile(`Golf Teams Backup ${today()}.json`,JSON.stringify({app:'weekly-golf-teams',saved:today(),P,W,CFG},null,1),'application/json','.json','Backup file',$('bmsg'))};
+$('restore').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;
+ try{const d=JSON.parse(await f.text());if(d.app!=='weekly-golf-teams'||typeof d.P!=='object')throw 0;
+  const np=Object.keys(d.P||{}).length,nw=Object.keys(d.W||{}).length;
+  for(const id of Object.keys(P))if(!d.P[id])delPlayer(id);
+  for(const id of Object.keys(W))if(!(d.W||{})[id])delWeek(id);
+  for(const [id,p] of Object.entries(d.P))putPlayer({id,name:String(p.name||''),hcp:hasH(p.hcp)?+p.hcp:'',phone:String(p.phone||''),email:String(p.email||''),notes:String(p.notes||''),in:!!p.in});
+  for(const [id,w] of Object.entries(d.W||{}))putWeek({id,date:String(w.date||id),teams:Array.isArray(w.teams)?w.teams.map(t=>Array.isArray(t)?t.map(String):[]):[]});
+  if(d.CFG){CFG={size:[2,3,4].includes(+d.CFG.size)?+d.CFG.size:2,balance:!!d.CFG.balance,current:d.CFG.current||null};putCfg()}
+  renderAll();fillForm('');$('bmsg').textContent=`Restored ${np} player${np===1?'':'s'} and ${nw} saved week${nw===1?'':'s'} from "${f.name}".`}
+ catch(err){$('bmsg').textContent='That file isn\'t a Weekly Golf Teams backup. Pick a file whose name starts with "Golf Teams Backup".'}};
+
+$('hist').onclick=e=>{const fb=e.target.closest('[data-f]');if(fb){const w=W[fb.dataset.f];if(w)saveToFile(`Golf Teams ${fileDate(w.date)}.txt`,weekText(w.date,w.teams),'text/plain','.txt','Text file');return}
+ const b=e.target.closest('[data-w]');if(!b)return;const w=W[b.dataset.w];if(!w)return;delWeek(w.id);renderHist();renderTeams();note(`Deleted ${fmtDate(w.date)}.`)};
+async function copyText(txt,ok){try{await navigator.clipboard.writeText(txt);note(ok)}catch(e){note('Your browser blocked copying. Select the text on screen and copy it instead.')}}
+$('copy').onclick=()=>{if(!CFG.current){note('Make teams first, then copy them.');return}
+ copyText(`Golf teams for ${fmtDate($('date').value||CFG.current.date)}:\n`+CFG.current.teams.map((t,i)=>`Team ${i+1}: ${t.map(nameOf).join(', ')}`).join('\n'),'Copied! Paste it into your group text.')};
+$('copyem').onclick=()=>{const em=players().filter(p=>p.in&&p.email).map(p=>p.email);
+ if(!em.length){note('No emails saved for this week\'s players yet.');return}
+ copyText(em.join(', '),`Copied ${em.length} email address${em.length>1?'es':''}. Paste them into the "To" line of an email.`)};
+renderAll();fillForm('');
+
+// ---------- connect to the shared database ----------
+const loading=setTimeout(()=>{if(!db)$('sync').textContent='Saving on this device only for now.'},10000);
+(async()=>{
+ let d=null;try{d=await window.claude?.use?.('db')}catch(e){}
+ clearTimeout(loading);
+ if(!d){$('sync').textContent=window.claude?'Saving on this device only. Open this page signed in to Claude to keep it everywhere.':'Saved automatically on this computer.';return}
+ db=d;$('sync').textContent='Loading your saved players…';
+ let got=0;const t=setTimeout(()=>{if(got<3)$('sync').textContent='Can\'t reach your saved data yet. Check the internet connection.'},10000);
+ const done=snap=>{if(!snap.metadata?.fromCache){got++;if(got>=3){clearTimeout(t);$('sync').textContent=readOnly?$('sync').textContent:'Saved automatically, on any device you open this on.'}}};
+ const fail=()=>{clearTimeout(t);$('sync').textContent='Can\'t reach your saved data right now. Changes stay on this device.'};
+ db.collection('players').onSnapshot(s=>{const n={};for(const x of s.docs){const v=x.data()||{};n[x.id]={id:x.id,name:String(v.name||''),hcp:hasH(v.hcp)?+v.hcp:'',phone:String(v.phone||''),email:String(v.email||''),notes:String(v.notes||''),in:!!v.in}}P=n;saveLocal();renderAll();done(s)},fail);
+ db.collection('weeks').onSnapshot(s=>{const n={};for(const x of s.docs){const v=x.data()||{};n[x.id]={id:x.id,date:String(v.date||x.id),teams:unTeams(v.teams)}}W=n;saveLocal();renderHist();renderTeams();done(s)},fail);
+ db.doc('settings/main').onSnapshot(s=>{if(s.exists){const v=s.data()||{};CFG={size:[2,3,4].includes(+v.size)?+v.size:2,balance:!!v.balance,current:v.current&&Array.isArray(v.current.teams)?{date:String(v.current.date||today()),teams:unTeams(v.current.teams)}:null};if(CFG.current)$('date').value=CFG.current.date;saveLocal();renderAll()}done(s)},fail);
+})();
+}
+</script>
+</body>
+</html>

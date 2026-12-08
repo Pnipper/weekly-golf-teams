@@ -1,0 +1,155 @@
+WEEKLY GOLF TEAMS - HOW TO USE IT
+==================================
+
+Developed by Paul Nipper
+
+This program keeps your list of golfers and makes fair teams each week.
+It mixes up partners so the same guys don't keep getting paired together.
+
+
+IT'S PRIVATE - IT DOES NOT USE THE INTERNET
+-------------------------------------------
+The program opens in your web browser (Edge, Chrome or Safari), but
+that does NOT mean it's on the internet.
+
+A browser is just a program that shows pages. It can show websites,
+and it can also show files that are on your own computer. This program
+is a file on your computer.
+
+- Nothing is sent anywhere. Your players' names, phone numbers and
+  emails stay on this computer.
+- The only time info leaves your computer is when YOU copy it into
+  an email or text and send it.
+- You can check: look at the address bar at the top. A website starts
+  with "https://". This program starts with "file:///C:/..." which
+  means it's a file on your own hard drive.
+- You can also turn off your Wi-Fi and it still works the same.
+
+
+GETTING STARTED (ONE TIME ONLY)
+-------------------------------
+1. In the email, point at the attachment "Weekly Golf Teams.html" and
+   click the download arrow. Then open your "Downloads" folder and
+   drag "Weekly Golf Teams" onto your Desktop.
+2. Double-click "Weekly Golf Teams" on your Desktop. It opens in your
+   web browser. You do not need the internet for it to work.
+
+That's it. Each week, just double-click it on your Desktop.
+Leave the file on your Desktop. Don't move it or rename it.
+
+
+ADDING YOUR PLAYERS (ONE TIME FOR EACH PLAYER)
+----------------------------------------------
+1. Scroll down to the box called "Player book".
+2. Make sure the dropdown at the top says "Add a new player".
+3. Type the player's:
+      - Name (this one is required)
+      - Handicap
+      - Phone number
+      - Email address
+      - Notes (anything else - cart or walking, tee time likes, etc.)
+4. Click "Save player".
+5. Click "Add a new player" and do the next one.
+
+Every player you save goes into the dropdown, so you never have to
+type them again.
+
+
+CHANGING A PLAYER'S INFO
+------------------------
+(For a new handicap, phone number or email.)
+1. In the "Player book", pick the player's name from the dropdown.
+   Their info fills in by itself.
+2. Change whatever needs changing.
+3. Click "Save changes".
+
+You can also click "Edit" next to any name in the "Who's playing" list.
+
+To remove a player: pick their name, click "Delete player", then click
+it a second time to make sure.
+
+
+MAKING THE TEAMS EACH WEEK
+--------------------------
+1. Set the "Match date" at the top of the green board.
+2. In the "Who's playing" list:
+      - Click "Nobody's in" to clear last week's checks,
+        then check off the guys who are playing.
+      - OR click "Everyone's in" and uncheck the few who are out.
+3. Under "Team settings", pick how many players per team (2, 3 or 4).
+   Optional: check "Even out the teams by handicap" so one team
+   doesn't get all the good players.
+4. Click the yellow "Make teams" button.
+5. Don't like the teams? Click "Make teams" again for a new mix.
+6. When you're happy, click "Save this week".
+   IMPORTANT: Saving is how the program remembers who played together,
+   so it can mix up partners next time.
+
+If the numbers don't come out even, a team will have one extra or one
+fewer player. The program tells you when this happens.
+
+
+EMAILING THE TEAMS TO THE PLAYERS
+---------------------------------
+1. Open Gmail and click "Compose" to start a new email.
+2. Go back to the golf program and click "Copy everyone's emails".
+3. In Gmail, click "Bcc" (on the right side of the "To" line) and paste
+   (Ctrl+V on Windows, Command+V on a Mac). Using Bcc keeps everyone's
+   email address private.
+4. Type a subject, like "Golf teams for Saturday".
+5. Go back to the golf program and click "Copy teams for a text".
+6. Click in the body of the email and paste.
+7. Click Send.
+
+The same "Copy teams for a text" button works for a group text message.
+
+
+SAVING A WEEK'S TEAMS TO A FILE ON YOUR COMPUTER
+------------------------------------------------
+1. After making the teams, click "Save week to a file" (on the green
+   board).
+2. A window opens. Pick the folder you want (for example, make a
+   folder in Documents called "Golf").
+3. The file name is filled in for you, like "Golf Teams 2026-12-12.txt".
+   You can change it if you want.
+4. Click Save.
+
+The file lists every team with each player's handicap, phone, email
+and notes. Double-click it any time to open it, or print it.
+
+Note: If no window opens and it just saves, look in your Downloads
+folder. (Chrome and Edge show the window. Other browsers may not.)
+
+
+PAST WEEKS
+----------
+At the bottom of the page is a list of every week you saved.
+- To save an old week to a file, click "Save to a file" under it.
+- To delete a week, click the X next to it.
+
+
+BACKING UP EVERYTHING (DO THIS NOW AND THEN)
+--------------------------------------------
+A backup file holds ALL your players and ALL your saved weeks.
+1. Near the bottom of the page, click "Back up everything to a file".
+2. Pick a safe place to keep it, like your Documents folder or a
+   USB stick.
+3. Click Save.
+
+If your players ever disappear (or you get a new computer):
+1. Open the program.
+2. Near the bottom, click "Restore from a backup file".
+3. Pick your most recent "Golf Teams Backup" file.
+Everything comes back just like it was when you made the backup.
+
+
+VERY IMPORTANT - DON'T LOSE YOUR PLAYERS
+----------------------------------------
+- Your players and past weeks are saved inside your web browser on
+  this computer.
+- Always open the program the same way, in the same browser.
+- Do NOT clear your browser's history, cookies or "site data". That
+  can erase your saved players.
+- Keep the program on your Desktop. Don't move or rename it.
+- Make a backup file every few weeks (see "Backing up everything"
+  above). Then nothing can really be lost.
