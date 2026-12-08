@@ -11,6 +11,15 @@
 
 <p align="center"><b>Version 1.0</b> · Developed by Paul Nipper</p>
 
+<p align="center">
+  <a href="https://github.com/Pnipper/weekly-golf-teams/releases/latest/download/Weekly-Golf-Teams.html"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-Weekly%20Golf%20Teams-2ea043?style=for-the-badge" alt="Download Weekly Golf Teams" height="44"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Pnipper/weekly-golf-teams/releases/latest/download/Weekly-Golf-Teams-v1.0.zip">Or download everything (program, directions, logo and desktop icon) as one zip file</a>
+</p>
+
+> **New to GitHub?** Just click the green **DOWNLOAD** button above. That's the whole program, one file. Save it to your Desktop and double-click it to start. You don't need a GitHub account.
+
 ![Weekly Golf Teams screenshot, showing three team cards on a green board (sample players)](docs/screenshot.png)
 
 ## What it does
@@ -26,7 +35,7 @@
 
 ## Getting started
 
-1. Download **`Weekly Golf Teams.html`**.
+1. Click the green **DOWNLOAD** button at the top of this page.
 2. Save it to your Desktop, or to a folder like `Documents\Golf Teams`.
 3. Double-click it. It opens in your web browser and is ready to use.
 
@@ -51,6 +60,7 @@ If Windows shows "Windows protected your PC", click **More info**, then **Run an
 | `Golf Teams Logo.png` | The logo as a picture |
 | `Make Desktop Icon.bat` | Creates the desktop shortcut with the logo (Windows) |
 | `docs/screenshot.png` | Screenshot for this page (sample players) |
+| `dist/Weekly-Golf-Teams-v1.0.zip` | All of the above in one zip, also attached to the release |
 
 ## Where the data is kept
 
